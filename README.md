@@ -39,6 +39,13 @@ Your progress is saved in your browser's local storage. It stays on that browser
 
 Download [`CSOPESY-finals-keywords.docx`](CSOPESY-finals-keywords.docx) and open it in Word. It follows the lecture order. Each lecture has key terms, then algorithms and step sequences, formulas, acronyms, and a **Don't Confuse** section of easily mixed-up pairs.
 
+## Related reviewers
+
+| Reviewer | Site | Repository |
+|---|---|---|
+| CPU Scheduling | https://aq7zo.github.io/csopesy-cpu-scheduling-reviewer/ | https://github.com/aq7zo/csopesy-cpu-scheduling-reviewer |
+| Process Control Block | https://aq7zo.github.io/csopesy-process-control-block-reviewer/ | https://github.com/aq7zo/csopesy-process-control-block-reviewer |
+
 ## Notes
 
 - The lecture slides (`sources/`) are not in this repository because they are the instructor's material. The exam still shows the cited slide text in its built-in source viewer, but the **Open original file** links don't work on the published site.
