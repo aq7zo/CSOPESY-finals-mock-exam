@@ -5164,7 +5164,7 @@ Sw==</script>
   VIEWS.picker = function () {
     var mm = masteryMap(), seen = attemptedIds(), last = store.attempts[store.attempts.length - 1];
     var h = '<div class="page stack stack--xl">';
-    h += pageHead('', 'Practice by topic', 'Quizzes are split by topic, one card each. Start a whole topic, or drill down by picking one of its subtopics on the card. Every question gives instant feedback. Practice results never change your mastery; only mock exams do.', BACK_BTN);
+    h += pageHead('', 'Practice by topic', 'Quizzes are split by topic, one card each. Start a whole topic, or drill down by picking one of its subtopics on the card.', BACK_BTN);
     function seg(name, label, cur, opts) {
       return '<span class="small strong">' + label + '</span><div class="segmented" role="radiogroup" aria-label="' + label + '">' +
         opts.map(function (o) { return '<span class="segmented__option"><input type="radio" id="' + name + '-' + o[0] + '" name="' + name + '" value="' + o[0] + '" data-action="' + name + '"' + (cur === o[0] ? ' checked' : '') + (o[2] ? ' disabled' : '') + '><label class="segmented__label" for="' + name + '-' + o[0] + '">' + o[1] + '</label></span>'; }).join('') + '</div>';
