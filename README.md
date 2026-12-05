@@ -10,7 +10,6 @@ A self-contained review tool for the CSOPESY (Operating Systems) finals, with a 
 |---|---|
 | [`CSOPESY-mock-finals-exam.html`](CSOPESY-mock-finals-exam.html) | The mock exam and practice quizzes. One HTML file that works offline. |
 | [`CSOPESY-finals-keywords.docx`](CSOPESY-finals-keywords.docx) | A two-column Word sheet of key terms, sequences, formulas and look-alike pairs to memorize. |
-| `index.html` | Opens the exam when you visit the GitHub Pages site. |
 
 ## Coverage
 
@@ -45,4 +44,4 @@ Download [`CSOPESY-finals-keywords.docx`](CSOPESY-finals-keywords.docx) and open
 - The lecture slides (`sources/`) are not in this repository because they are the instructor's material. The exam still shows the cited slide text in its built-in source viewer, but the **Open original file** links don't work on the published site.
 - Everything comes from the lecture slides only. If something looks wrong, check the cited slide.
 
-Built with Mock Exam Builder.
+Built with [`Mock Exam Builder`](https://github.com/aq7zo/mock-exam-builder).
