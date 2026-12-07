@@ -24,12 +24,12 @@ Lectures 2 to 9:
 7. Main Memory
 8. Virtual Memory
 
-The bank has 142 questions on concepts and terms: single answer, multi-select and True/False. Each mock exam draws 50 of them, weighted by how much each lecture covers. Problem-solving questions are planned and show as "coming soon" in the app.
+The bank has 261 questions: 158 on concepts and terms and 103 problem-solving questions, all single answer, multi-select or True/False. Problem-solving questions come in problem sets (scheduling tables, paging and frame allocation, page replacement, semaphore traces, C++ class analysis), and each set's setup is shown above every one of its questions. The bank also includes the midterm exam's questions and the paging and frame-allocation exercises. Each mock exam draws 100 questions (66 concept, 34 problem solving), weighted by how much each lecture covers.
 
 ## How to use it
 
-- **Mock exam:** 50 items across all topics. Answers are revealed only after you submit. You can reorder the sections, and after your first attempt the app recommends a weakest-first order. Mock exams are the only thing that sets your mastery per topic.
-- **Practice by topic:** quizzes on one topic or subtopic with instant feedback. They put the concepts you missed in your latest mock exam first. Practice never changes your mastery.
+- **Mock exam:** 100 items across all topics, with each problem set's questions kept together. Answers are revealed only after you submit. You can reorder the sections, and after your first attempt the app recommends a weakest-first order. Mock exams are the only thing that sets your mastery per topic.
+- **Practice by topic:** quizzes on one topic or subtopic with instant feedback, on concepts, problem solving or both. They put the concepts you missed in your latest mock exam first. Practice never changes your mastery.
 - **Results:** score per topic, misconceptions (wrong while sure), lucky guesses, a study plan and a full answer review.
 - **Citations:** every revealed answer links to the slide it comes from, with the supporting text highlighted.
 
