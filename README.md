@@ -51,6 +51,6 @@ Download [`CSOPESY-finals-keywords.docx`](CSOPESY-finals-keywords.docx) and open
 ## Notes
 
 - The lecture slides (`sources/`) are not in this repository because they are the instructor's material. The exam still shows the cited slide text in its built-in source viewer, but the **Open original file** links don't work on the published site.
-- Everything comes from the lecture slides only. If something looks wrong, check the cited slide.
+- Questions come from the lecture slides, the midterm exam and the class's paging and frame-allocation exercises, and nothing else. Canvas didn't show the midterm's correct answers, so that answer key was worked out after the exam. If something looks wrong, check the cited source.
 
 Built with [`Mock Exam Builder`](https://github.com/aq7zo/mock-exam-builder).
