@@ -41,13 +41,12 @@ Download [`CSOPESY-finals-keywords.docx`](CSOPESY-finals-keywords.docx) and open
 
 ## Related reviewers
 
-The home screen links to each reviewer under **Practice by topic**, and each reviewer's top bar links back here.
-
 | Reviewer | Site | Repository |
 |---|---|---|
 | CPU Scheduling | https://aq7zo.github.io/csopesy-cpu-scheduling-reviewer/ | https://github.com/aq7zo/csopesy-cpu-scheduling-reviewer |
 | Memory Management | https://aq7zo.github.io/csopesy-memory-management-reviewer/ | https://github.com/aq7zo/csopesy-memory-management-reviewer |
 | Process Control Block | https://aq7zo.github.io/csopesy-process-control-block-reviewer/ | https://github.com/aq7zo/csopesy-process-control-block-reviewer |
+| The OS Study Workbook (created by @IsTyrone)| https://istyrone.github.io/CSOPESY | https://github.com/IsTyrone/CSOPESY |
 
 ## Notes
 
